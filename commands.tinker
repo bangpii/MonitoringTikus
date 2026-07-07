@@ -1,0 +1,29 @@
+use App\Models\Guest;
+use App\Helpers\BarcodeHelper;
+use Picqer\Barcode\BarcodeGeneratorPNG;
+use Picqer\Barcode\BarcodeGenerator;
+
+echo "\n=== BARCODE TESTING IN TINKER ===\n\n";
+
+// Test 1: Check if Picqer is available
+echo "Test 1: Check Picqer availability\n";
+try {
+    $gen = new BarcodeGeneratorPNG();
+    echo "  ✅ BarcodeGeneratorPNG loaded\n";
+} catch (Exception $e) {
+    echo "  ❌ Error: " . $e->getMessage() . "\n";
+}
+
+echo "\nTest 2: Test BarcodeHelper\n";
+$testBarcode = "BUDUCK-1-TEST1234";
+$base64 = BarcodeHelper::generateBase64($testBarcode);
+echo "  - Base64 length: " . (strlen($base64) > 100 ? strlen($base64) . ' chars ✅' : 'FAILED ❌') . "\n";
+echo "  - Starts with: " . substr($base64, 0, 20) . "...\n";
+
+echo "\nTest 3: Test BarcodeHelper->img()\n";
+$img = BarcodeHelper::img($testBarcode, "Test");
+echo "  - HTML length: " . strlen($img) . " chars\n";
+echo "  - Contains img tag: " . (strpos($img, '<img') !== false ? '✅' : '❌') . "\n";
+echo "  - Contains base64: " . (strpos($img, 'base64') !== false ? '✅' : '❌') . "\n";
+
+echo "\n=== ALL TESTS COMPLETED ===\n";

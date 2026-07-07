@@ -1,0 +1,1094 @@
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&display=swap');
+
+/* ========== NATURE THEME VARIABLES - BROWN/MILK COFFEE ========== */
+:root {
+    --cream: #ffecf2;
+    --brown-dark: #254117;
+    --brown-medium: #97a273;
+    --brown-light: #ffbd59;
+    --shadow: 0 2px 2px rgb(0 0 0 / 0.3);
+}
+
+html {
+    scroll-behavior: smooth !important;
+    width: 100vw !important;
+}
+
+body {
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', 'Josefin Sans', sans-serif !important;
+    padding: 0 !important;
+    width: 100% !important;
+    overflow-x: hidden !important;
+    background-color: var(--cream) !important;
+    color: var(--brown-dark) !important;
+}
+
+/* ========== NATURE THEME COLORS & BACKGROUNDS ========== */
+section .animate {
+    transition: 1s;
+}
+
+/* Background Colors - No light/dark mode, use cream and brown */
+.bg-light-dark {
+    background-color: #ffecf2 !important;
+    /* margin-top: 4rem !important;
+    
+    margin-bottom: 4rem !important; */
+
+}
+
+.bg-white-black {
+    background-color: #f10fb2 !important;
+    color: white !important;
+}
+
+/* Smartphone mode only - make text white for white-black sections */
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black h1,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black h2,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black h3,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black h4,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black h5,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black h6,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black p,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black span,
+.col-sm-7.col-md-6.col-lg-5.col-xl-4.col-xxl-3 .bg-white-black a {
+    color: white !important;
+}
+
+/* Love story timeline lines - make white */
+#love-story .border-secondary {
+    border-color: white !important;
+}
+
+/* SVG styling for white-black sections */
+.bg-white-black svg path {
+    fill: white !important;
+}
+
+/* ========== TEXT COLORS & STYLING ========== */
+.text-theme-auto {
+    color: var(--brown-dark) !important;
+}
+
+.nav-link {
+    color: var(--brown-dark) !important;
+}
+
+.nav-link:hover {
+    color: var(--brown-medium) !important;
+}
+
+/* ========== NATURE BUTTON STYLING ========== */
+.btn-outline-auto {
+    --bs-btn-color: var(--brown-dark);
+    --bs-btn-border-color: var(--brown-dark);
+    --bs-btn-hover-color: var(--cream);
+    --bs-btn-hover-bg: var(--brown-medium);
+    --bs-btn-hover-border-color: var(--brown-medium);
+    --bs-btn-focus-shadow-rgb: var(--brown-dark);
+    --bs-btn-active-color: var(--cream);
+    --bs-btn-active-bg: var(--brown-dark);
+    --bs-btn-active-border-color: var(--brown-dark);
+    --bs-btn-disabled-color: var(--brown-dark);
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-border-color: var(--brown-dark);
+    --bs-gradient: none;
+}
+
+/* ========== OVERLAY & BACKDROP ========== */
+.bg-overlay-auto {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(0.25rem);
+}
+
+/* Make overlay inside #home transparent so inner content keeps section background */
+#home .bg-overlay-auto {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+}
+
+/* ========== NAVBAR STYLING ========== */
+.mynavbar {
+    background-color: rgba(255, 236, 242, 0.95) !important;
+    backdrop-filter: blur(4px);
+}
+
+.mynavbar .nav-link {
+    text-transform: uppercase;
+    color: var(--brown-dark) !important;
+}
+
+.mynavbar .nav-link:hover {
+    color: var(--brown-medium) !important;
+}
+
+.navbar {
+    background-color: rgba(255, 236, 242, 0.95) !important;
+    backdrop-filter: blur(0.5rem);
+}
+
+.navbar-brand {
+    font-family: 'Monsieur La Doulaise', cursive;
+    font-size: 1.5rem;
+    color: var(--brown-dark) !important;
+}
+
+.offcanvas-header h5 {
+    font-family: 'Monsieur La Doulaise', cursive;
+    font-size: 2.0rem;
+    color: var(--brown-dark);
+}
+
+/* ========== SECTION BACKGROUNDS ========== */
+.sec-1 {
+    background-image: url(../assets/img/BG\ Page\ 1.jpg);
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    margin-top: -4rem;
+}
+
+.sec-2 {
+    background-image: url(../assets/img/BG\ Page\ 2.jpg);
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    padding-top: 15rem;
+    padding-bottom: 5rem;
+}
+
+.sec-3 {
+    background-color: var(--brown-dark);
+    color: var(--cream);
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+}
+
+/* ========== SECTION TYPOGRAPHY ========== */
+.sec-1 h1 {
+    margin-top: 40px;
+    text-align: center;
+    font-family: 'Monsieur La Doulaise';
+    font-weight: bold;
+    font-size: 7.0rem;
+    color: var(--brown-medium);
+}
+
+.sec-1 h2 {
+    color: var(--brown-dark);
+    font-family: 'Monsieur La Doulaise';
+    font-size: 5rem;
+    font-weight: bold;
+}
+
+.sec-1 h4 {
+    border: 2px solid var(--brown-light);
+    margin-top: 20px;
+    font-family: 'Times New Roman';
+    font-size: 3rem;
+    font-weight: bold;
+    padding: 10px;
+    display: inline;
+    width: 215px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sec-1 h5 {
+    margin-top: 20px;
+    font-family: 'Times New Roman';
+    font-size: 1.5rem;
+    font-weight: light;
+    display: flex;
+    justify-content: center;
+    color: var(--brown-medium);
+}
+
+.sec-2 h1 {
+    margin-top: 40px;
+    font-family: 'Monsieur La Doulaise';
+    font-size: 2rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    color: var(--brown-dark);
+    font-style: italic;
+}
+
+.sec-2 h2 {
+    margin-top: 30px;
+    font-family: 'Monsieur La Doulaise';
+    font-size: 5rem;
+    display: flex;
+    justify-content: center;
+    color: var(--brown-medium);
+}
+
+.sec-2 h3 {
+    margin-top: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-family: 'Times New Roman';
+    font-size: 1.3rem;
+    display: flex;
+    justify-content: center;
+    color: var(--brown-medium);
+}
+
+.sec-3 h2 {
+    color: mintcream;
+    font-family: 'Monsieur La Doulaise';
+    font-size: 5rem;
+    font-weight: bold;
+}
+
+/* ========== CARDS & COMPONENTS ========== */
+.sec-3 .card {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.sec-3 .card-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+}
+
+.sec-3 .card-body {
+    font-size: 1rem;
+}
+
+.sec-3 .card-footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+/* ========== IMAGES ========== */
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+.sec-1 .animate .profile {
+    border-radius: 200px;
+    border: 2px solid var(--brown-light);
+    width: 55%;
+    height: 70%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 150px;
+}
+
+/* ========== AUDIO ICON ========== */
+.audio-icon-wrapper {
+    width: 4rem;
+    height: 4rem;
+    font-size: 4rem;
+    position: fixed;
+    bottom: 2.5rem;
+    right: 2rem;
+    cursor: pointer;
+    color: white;
+    opacity: 0.5;
+    mix-blend-mode: difference;
+    animation: rotating 4s linear infinite;
+    transform-origin: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 0;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes rotating {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadings {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes grow {
+    from {
+        width: 0;
+    }
+    to {
+        width: 40%;
+    }
+}
+
+@keyframes grow-2 {
+    from {
+        width: 0;
+    }
+    to {
+        width: 65%;
+    }
+}
+
+@keyframes grow-3 {
+    from {
+        width: 0;
+    }
+    to {
+        width: 80%;
+    }
+}
+
+@keyframes grotate {
+    from {
+        width: 0;
+        transform: rotate(0);
+    }
+    to {
+        width: 23%;
+        transform: rotate(370deg);
+    }
+}
+
+/* ========== SCROLL ANIMATIONS ========== */
+/* Base animation states - hidden by default */
+.animate-flower-1,
+.animate-flower-2,
+.animate-flower-3 {
+    opacity: 0.4 !important;
+    z-index: 10 !important;
+    pointer-events: none !important;
+    position: absolute !important;
+    max-width: 90px !important;
+    width: auto !important;
+    height: auto !important;
+    transition: opacity 0.6s ease !important;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+/* Make flowers visible on scroll */
+.animate-flower-1.show-animate,
+.animate-flower-2.show-animate,
+.animate-flower-3.show-animate {
+    opacity: 0.85 !important;
+}
+
+/* Alternate styles for different flowers */
+.animate-flower-1 {
+    max-width: 80px;
+}
+
+.animate-flower-2 {
+    max-width: 90px;
+    transform: scaleX(-1);
+}
+
+.animate-flower-3 {
+    max-width: 70px;
+    opacity: 0.4 !important;
+}
+
+/* Home decorative flowers */
+/* Home decorative flowers
+   Customize X/Y and size via the CSS variables below.
+   - --home-bunga3-x/--home-bunga3-y/--home-bunga3-size
+   - --home-bunga5-x/--home-bunga5-y/--home-bunga5-size
+   Values accept px, %, calc(), etc. Use negative values to offset outside margin.
+*/
+
+:root {
+    --home-bunga3-x: -30px; /* distance from left of section */
+    --home-bunga3-y: -60px; /* distance from top of section */
+    --home-bunga3-size: 140%; /* width of image */
+    --home-bunga3-mirror: scaleX(1); /* set to scaleX(-1) to flip */
+    --home-bunga3-rotate: 180deg; /* rotation angle */
+
+    --home-bunga4-x: calc(100% + 40px); /* distance from right of section */
+    --home-bunga4-y: -50px; /* distance from top of section */
+    --home-bunga4-size: 50%; /* width of image */
+    --home-bunga4-mirror: scaleX(-1); /* flipped by default */
+    --home-bunga4-rotate: 90deg; /* rotation angle */
+
+    --home-bunga5-x: 50%; /* center by default */
+    --home-bunga5-y: -60px; /* distance from bottom of section if using bottom anchor */
+    --home-bunga5-size: 140%;
+    --home-bunga5-mirror: scaleX(1);
+    --home-bunga5-rotate: 0deg;
+
+    /* Opacity and stacking control (editable by user) */
+    --home-bunga3-opacity: 0.95;
+    --home-bunga3-z: 0; /* lower than text by default */
+    --home-bunga3-offset-below-text: 0px; /* add pixels to push flower further below text */
+
+    --home-bunga4-opacity: 0.95;
+    --home-bunga4-z: 0;
+    --home-bunga4-offset-below-text: 0px;
+
+    --home-bunga5-opacity: 0.95;
+    --home-bunga5-z: 0;
+    --home-bunga5-offset-below-text: 0px;
+
+    /* Bride section flower decorations - Left and Right */
+    --bride-bunga-left-x: -20px; /* distance from left edge */
+    --bride-bunga-left-y: -30px; /* distance from top */
+    --bride-bunga-left-size: 120%; /* width */
+    --bride-bunga-left-mirror: scaleX(1); /* normal or flipped */
+    --bride-bunga-left-rotate: 0deg; /* rotation angle */
+    --bride-bunga-left-opacity: 0.9;
+    --bride-bunga-left-z: 0;
+
+    --bride-bunga-right-x: -30px; /* distance from right edge */
+    --bride-bunga-right-y: 140px; /* offset from center (0px = center, positive = below, negative = above) */
+    --bride-bunga-right-size: 80%; /* width */
+    --bride-bunga-right-mirror: scaleX(1); /* flipped by default */
+    --bride-bunga-right-rotate: 0deg; /* rotation angle */
+    --bride-bunga-right-opacity: 1;
+    --bride-bunga-right-z: 0;
+
+    /* Wedding-date section flower decoration - Right top corner */
+    --wedding-date-bunga-x: 0px; /* distance from right edge */
+    --wedding-date-bunga-y: -40px; /* distance from top */
+    --wedding-date-bunga-size: 120%; /* width */
+    --wedding-date-bunga-mirror: scaleX(-1); /* flipped by default */
+    --wedding-date-bunga-rotate: 0deg; /* rotation angle */
+    --wedding-date-bunga-opacity: 0.7;
+    --wedding-date-bunga-z: 0;
+
+    /* Love-gift section flower decoration - Top center */
+    --love-gift-bunga-x: 50%; /* center horizontally */
+    --love-gift-bunga-y: -150px; /* distance from top */
+    --love-gift-bunga-size: 140%; /* width */
+    --love-gift-bunga-mirror: scaleX(1); /* normal */
+    --love-gift-bunga-rotate: 0deg; /* rotation angle */
+    --love-gift-bunga-opacity: 0.9;
+    --love-gift-bunga-z: 0;
+
+    /* Splash page - 4 corner flowers */
+    /* Top-left corner - bunga3 */
+    --splash-bunga-tl-x: -380px; /* distance from left */
+    --splash-bunga-tl-y: 0px; /* distance from top */
+    --splash-bunga-tl-size: 80%; /* width */
+    --splash-bunga-tl-mirror: scaleX(1); /* normal */
+    --splash-bunga-tl-rotate: 90deg; /* rotation angle */
+    --splash-bunga-tl-opacity: 1;
+    --splash-bunga-tl-z: 1;
+
+    /* Top-right corner - bunga3 flipped */
+    --splash-bunga-tr-x: -380px; /* distance from right */
+    --splash-bunga-tr-y: -40px; /* distance from top */
+    --splash-bunga-tr-size: 80%; /* width */
+    --splash-bunga-tr-mirror: scaleX(1); /* flipped */
+    --splash-bunga-tr-rotate: 270deg; /* rotation angle */
+    --splash-bunga-tr-opacity: 1;
+    --splash-bunga-tr-z: 1;
+
+    /* Bottom-left corner - bunga2 */
+    --splash-bunga-bl-x: -80px; /* distance from left */
+    --splash-bunga-bl-y: -300px; /* distance from bottom */
+    --splash-bunga-bl-size: 50%; /* width */
+    --splash-bunga-bl-mirror: scaleX(1); /* normal */
+    --splash-bunga-bl-rotate: 0deg; /* rotation angle */
+    --splash-bunga-bl-opacity: 1;
+    --splash-bunga-bl-z: 3; /* above top flowers */
+
+    /* Bottom-right corner - bunga2 flipped */
+    --splash-bunga-br-x: -80px; /* distance from right */
+    --splash-bunga-br-y: -300px; /* distance from bottom */
+    --splash-bunga-br-size: 50%; /* width */
+    --splash-bunga-br-mirror: scaleX(-1); /* flipped */
+    --splash-bunga-br-rotate: 0deg; /* rotation angle */
+    --splash-bunga-br-opacity: 1;
+    --splash-bunga-br-z: 3; /* above top flowers */
+}
+    from {
+        transform: translateY(-250px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+
+@keyframes slideUpFromBottom {
+    from {
+        transform: translateY(250px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.home-bunga-3,
+
+.home-bunga-4,
+.home-bunga-5 {
+    position: absolute;
+    /* width set individually below; keep pointer-events disabled */
+    height: auto;
+    pointer-events: none;
+    transform-origin: center center;
+    opacity: 0;
+    transition: opacity 0.2s linear;
+}
+
+.home-bunga-3 {
+    left: var(--home-bunga3-x);
+    /* allow pushing the flower further down relative to the provided Y value */
+    top: calc(var(--home-bunga3-y) + var(--home-bunga3-offset-below-text));
+    width: var(--home-bunga3-size);
+    opacity: var(--home-bunga3-opacity);
+    z-index: var(--home-bunga3-z);
+    transform: var(--home-bunga3-mirror) rotate(var(--home-bunga3-rotate));
+    /* default: no animation */
+    animation: none;
+}
+
+.home-bunga-3.animate-in {
+    animation: slideDownToPosition 2s ease-out forwards;
+}
+}
+
+.home-bunga-3[data-aos] {
+    animation: slideDownToPosition 2s ease-out forwards !important;
+}
+
+.home-bunga-4 {
+    left: var(--home-bunga4-x);
+    /* allow pushing the flower further down relative to the provided Y value */
+    top: calc(var(--home-bunga4-y) + var(--home-bunga4-offset-below-text));
+    width: var(--home-bunga4-size);
+    opacity: var(--home-bunga4-opacity);
+    z-index: var(--home-bunga4-z);
+    /* translate negative half-width to align right edge with the left position */
+    transform: translateX(-100%) var(--home-bunga4-mirror) rotate(var(--home-bunga4-rotate));
+    /* default: no animation */
+    animation: none;
+}
+
+.home-bunga-4.animate-in {
+    animation: slideDownToPositionRight 2s ease-out forwards;
+}
+}
+
+.home-bunga-4[data-aos] {
+    animation: slideDownToPositionRight 2s ease-out forwards !important;
+}
+
+.home-bunga-5 {
+    /* by default we anchor from bottom center; adjust with variables */
+    left: var(--home-bunga5-x);
+    bottom: calc(var(--home-bunga5-y) + var(--home-bunga5-offset-below-text));
+    transform: translateX(-50%) var(--home-bunga5-mirror) rotate(var(--home-bunga5-rotate));
+    width: var(--home-bunga5-size);
+    opacity: var(--home-bunga5-opacity);
+    z-index: var(--home-bunga5-z);
+    /* default: no animation */
+    animation: none;
+}
+
+.home-bunga-5.animate-in {
+    animation: slideUpToPosition 2s ease-out forwards;
+}
+}
+
+.home-bunga-5[data-aos] {
+    animation: slideUpToPosition 2s ease-out forwards !important;
+}
+
+/* ========== SPLASH PAGE CORNER FLOWERS ========== */
+.splash-bunga-tl,
+.splash-bunga-tr,
+.splash-bunga-bl,
+.splash-bunga-br {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+    transform-origin: center center;
+}
+
+.splash-bunga-tl {
+    left: var(--splash-bunga-tl-x);
+    top: var(--splash-bunga-tl-y);
+    width: var(--splash-bunga-tl-size);
+    opacity: var(--splash-bunga-tl-opacity);
+    z-index: var(--splash-bunga-tl-z);
+    transform: var(--splash-bunga-tl-mirror) rotate(var(--splash-bunga-tl-rotate));
+}
+
+.splash-bunga-tr {
+    right: var(--splash-bunga-tr-x);
+    top: var(--splash-bunga-tr-y);
+    width: var(--splash-bunga-tr-size);
+    opacity: var(--splash-bunga-tr-opacity);
+    z-index: var(--splash-bunga-tr-z);
+    transform: var(--splash-bunga-tr-mirror) rotate(var(--splash-bunga-tr-rotate));
+}
+
+.splash-bunga-bl {
+    left: var(--splash-bunga-bl-x);
+    bottom: var(--splash-bunga-bl-y);
+    width: var(--splash-bunga-bl-size);
+    opacity: var(--splash-bunga-bl-opacity);
+    z-index: var(--splash-bunga-bl-z);
+    transform: var(--splash-bunga-bl-mirror) rotate(var(--splash-bunga-bl-rotate));
+    filter: drop-shadow(0 12px 25px rgba(0, 0, 0, 0.25));
+}
+
+.splash-bunga-br {
+    right: var(--splash-bunga-br-x);
+    bottom: var(--splash-bunga-br-y);
+    width: var(--splash-bunga-br-size);
+    opacity: var(--splash-bunga-br-opacity);
+    z-index: var(--splash-bunga-br-z);
+    transform: var(--splash-bunga-br-mirror) rotate(var(--splash-bunga-br-rotate));
+    filter: drop-shadow(0 12px 25px rgba(0, 0, 0, 0.25));
+}
+
+/* Splash frame - centered */
+.splash-frame {
+    position: absolute;
+    left: 49%;
+    top: 45%;
+    transform: translate(-50%, -50%);
+    height: max(90vh, 700px);
+    width: auto;
+    pointer-events: none;
+    z-index: 0;
+    display: none; /* Hidden by default on desktop */
+}
+
+/* Mobile responsive - show frame, hide top flowers */
+@media (max-width: 768px) {
+    .splash-frame {
+        display: block; /* Show frame on mobile */
+    }
+    
+    .splash-bunga-tl,
+    .splash-bunga-tr {
+        display: none; /* Hide top flowers on mobile */
+    }
+}
+
+/* Desktop responsive - show top flowers, hide frame */
+@media (min-width: 769px) {
+    .splash-bunga-tl,
+    .splash-bunga-tr {
+        display: block; /* Show top flowers on desktop */
+    }
+}
+
+/* Extra large frame for width around 577px (tablet) */
+@media (min-width: 577px) and (max-width: 768px) {
+    .splash-frame {
+        height: max(100vh, 850px);
+    }
+}
+
+/* Smaller frame for width below 390px */
+@media (max-width: 389px) {
+    .splash-frame {
+        height: max(75vh, 500px);
+    }
+}
+
+/* Splash page content styling */
+#welcome .d-flex.flex-column.text-center {
+    color: #f10fb2;
+}
+
+#welcome .d-flex.flex-column.text-center h2,
+#welcome .d-flex.flex-column.text-center h3,
+#welcome .d-flex.flex-column.text-center p,
+#welcome .d-flex.flex-column.text-center small {
+    color: #f10fb2;
+}
+
+#welcome #open-invitation-btn {
+    background-color: #f10fb2;
+    border-color: #f10fb2;
+    color: white;
+}
+
+#welcome #open-invitation-btn:hover,
+#welcome #open-invitation-btn:focus {
+    background-color: #254117;
+    border-color: #254117;
+    color: white;
+}
+
+/* ========== KEYFRAME ANIMATIONS FOR HOME FLOWERS ========== */
+@keyframes slideDownToPosition {
+    from {
+        top: calc(var(--home-bunga3-y) - 300px);
+        opacity: 0;
+        transform: var(--home-bunga3-mirror) rotate(var(--home-bunga3-rotate));
+    }
+    to {
+        top: calc(var(--home-bunga3-y) + var(--home-bunga3-offset-below-text));
+        opacity: var(--home-bunga3-opacity);
+        transform: var(--home-bunga3-mirror) rotate(var(--home-bunga3-rotate));
+    }
+}
+
+@keyframes slideDownToPositionRight {
+    from {
+        top: calc(var(--home-bunga4-y) - 300px);
+        opacity: 0;
+        transform: translateX(-100%) var(--home-bunga4-mirror) rotate(var(--home-bunga4-rotate));
+    }
+    to {
+        top: calc(var(--home-bunga4-y) + var(--home-bunga4-offset-below-text));
+        opacity: var(--home-bunga4-opacity);
+        transform: translateX(-100%) var(--home-bunga4-mirror) rotate(var(--home-bunga4-rotate));
+    }
+}
+
+@keyframes slideUpToPosition {
+    from {
+        bottom: calc(var(--home-bunga5-y) - 300px);
+        opacity: 0;
+        transform: translateX(-50%) var(--home-bunga5-mirror) rotate(var(--home-bunga5-rotate));
+    }
+    to {
+        bottom: calc(var(--home-bunga5-y) + var(--home-bunga5-offset-below-text));
+        opacity: var(--home-bunga5-opacity);
+        transform: translateX(-50%) var(--home-bunga5-mirror) rotate(var(--home-bunga5-rotate));
+    }
+}
+
+/* ========== KEYFRAME ANIMATIONS FOR BRIDE FLOWERS ========== */
+@keyframes slideInFromLeft {
+    from {
+        left: calc(var(--bride-bunga-left-x) - 300px);
+        opacity: 0;
+        transform: var(--bride-bunga-left-mirror) rotate(var(--bride-bunga-left-rotate));
+    }
+    to {
+        left: var(--bride-bunga-left-x);
+        opacity: var(--bride-bunga-left-opacity);
+        transform: var(--bride-bunga-left-mirror) rotate(var(--bride-bunga-left-rotate));
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        right: calc(var(--bride-bunga-right-x) - 300px);
+        opacity: 0;
+        transform: translateY(-50%) var(--bride-bunga-right-mirror) rotate(var(--bride-bunga-right-rotate));
+    }
+    to {
+        right: var(--bride-bunga-right-x);
+        opacity: var(--bride-bunga-right-opacity);
+        transform: translateY(-50%) var(--bride-bunga-right-mirror) rotate(var(--bride-bunga-right-rotate));
+    }
+}
+
+/* ========== BRIDE SECTION DECORATIVE FLOWERS ========== */
+.bride-bunga-left,
+.bride-bunga-right {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+    transform-origin: center center;
+    animation: none;
+    opacity: 0;
+    transition: opacity 0.2s linear;
+}
+
+.bride-bunga-left {
+    left: var(--bride-bunga-left-x);
+    top: var(--bride-bunga-left-y);
+    width: var(--bride-bunga-left-size);
+    opacity: var(--bride-bunga-left-opacity);
+    z-index: var(--bride-bunga-left-z);
+    transform: var(--bride-bunga-left-mirror) rotate(var(--bride-bunga-left-rotate));
+}
+
+.bride-bunga-left.animate-in {
+    animation: slideInFromLeft 2s ease-out forwards;
+}
+}
+
+.bride-bunga-left[data-aos] {
+    animation: slideInFromLeft 2s ease-out forwards !important;
+}
+
+.bride-bunga-right {
+    right: var(--bride-bunga-right-x);
+    top: calc(50% + var(--bride-bunga-right-y));
+    width: var(--bride-bunga-right-size);
+    opacity: var(--bride-bunga-right-opacity);
+    z-index: var(--bride-bunga-right-z);
+    transform: translateY(-50%) var(--bride-bunga-right-mirror) rotate(var(--bride-bunga-right-rotate));
+}
+
+.bride-bunga-right.animate-in {
+    animation: slideInFromRight 2s ease-out forwards;
+}
+}
+
+.bride-bunga-right[data-aos] {
+    animation: slideInFromRight 2s ease-out forwards !important;
+}
+
+/* ========== KEYFRAME ANIMATIONS FOR WEDDING-DATE & LOVE-GIFT FLOWERS ========== */
+@keyframes slideDownWeddingDateBunga {
+    from {
+        top: calc(var(--wedding-date-bunga-y) - 300px);
+        opacity: 0;
+        transform: var(--wedding-date-bunga-mirror) rotate(var(--wedding-date-bunga-rotate));
+    }
+    to {
+        top: var(--wedding-date-bunga-y);
+        opacity: var(--wedding-date-bunga-opacity);
+        transform: var(--wedding-date-bunga-mirror) rotate(var(--wedding-date-bunga-rotate));
+    }
+}
+
+@keyframes slideDownLoveGiftBunga {
+    from {
+        top: calc(var(--love-gift-bunga-y) - 300px);
+        opacity: 0;
+        transform: translateX(-50%) var(--love-gift-bunga-mirror) rotate(var(--love-gift-bunga-rotate));
+    }
+    to {
+        top: var(--love-gift-bunga-y);
+        opacity: var(--love-gift-bunga-opacity);
+        transform: translateX(-50%) var(--love-gift-bunga-mirror) rotate(var(--love-gift-bunga-rotate));
+    }
+}
+
+/* Wedding-date section flower decoration */
+.wedding-date-bunga {
+    position: absolute;
+    right: var(--wedding-date-bunga-x);
+    top: var(--wedding-date-bunga-y);
+    width: var(--wedding-date-bunga-size);
+    height: auto;
+    opacity: var(--wedding-date-bunga-opacity);
+    z-index: var(--wedding-date-bunga-z);
+    pointer-events: none;
+    transform-origin: center center;
+    transform: var(--wedding-date-bunga-mirror) rotate(var(--wedding-date-bunga-rotate));
+    animation: none;
+    opacity: 0;
+    transition: opacity 0.2s linear;
+}
+
+.wedding-date-bunga.animate-in {
+    animation: slideDownWeddingDateBunga 2s ease-out forwards;
+}
+}
+
+.wedding-date-bunga[data-aos] {
+    animation: slideDownWeddingDateBunga 2s ease-out forwards !important;
+}
+
+/* Love-gift section flower decoration */
+.love-gift-bunga {
+    position: absolute;
+    left: var(--love-gift-bunga-x);
+    top: var(--love-gift-bunga-y);
+    width: var(--love-gift-bunga-size);
+    height: auto;
+    opacity: var(--love-gift-bunga-opacity);
+    z-index: var(--love-gift-bunga-z);
+    pointer-events: none;
+    transform-origin: center center;
+    transform: translateX(-50%) var(--love-gift-bunga-mirror) rotate(var(--love-gift-bunga-rotate));
+    animation: none;
+    opacity: 0;
+    transition: opacity 0.2s linear;
+    opacity: var(--home-bunga3-opacity, 1) !important;
+    opacity: var(--home-bunga4-opacity, 1) !important;
+    opacity: var(--home-bunga5-opacity, 1) !important;
+    opacity: var(--bride-bunga-left-opacity, 1) !important;
+    opacity: var(--bride-bunga-right-opacity, 1) !important;
+    opacity: var(--wedding-date-bunga-opacity, 1) !important;
+}
+
+.love-gift-bunga.animate-in {
+        opacity: var(--love-gift-bunga-opacity, 1) !important;
+    animation: slideDownLoveGiftBunga 2s ease-out forwards;
+}
+}
+
+.love-gift-bunga[data-aos] {
+    animation: slideDownLoveGiftBunga 2s ease-out forwards !important;
+}
+
+/* ========== FORM STYLING ========== */
+.form-control,
+.form-select {
+    background-color: #f10fb2 !important;
+    color: white !important;
+    border-color: #97a273 !important;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #97a273 !important;
+    color: white !important;
+    border-color: #ffbd59 !important;
+    box-shadow: 0 0 0 0.25rem rgba(241, 15, 178, 0.25) !important;
+}
+
+.form-label {
+    color: var(--brown-dark) !important;
+    font-weight: 500;
+}
+
+/* ========== MESSAGE CONTAINER STYLING ========== */
+.messages-container .card {
+    background-color: #f10fb2 !important;
+    border-color: #97a273 !important;
+}
+
+.messages-container .card-body {
+    color: white !important;
+}
+
+.messages-container .card-title {
+    color: white !important;
+}
+
+.messages-container .card-text {
+    color: white !important;
+}
+
+.messages-container .text-muted {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.messages-container .fa-quote-left {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* ========== STATS CARDS STYLING ========== */
+#messages .card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+#messages .card-title,
+#messages .card-text {
+    color: white !important;
+}
+
+#messages .bg-success {
+    background-color: #038b50 !important;
+}
+
+#messages .bg-primary {
+    background-color: #0b5ed7 !important;
+}
+
+#messages .bg-opacity-10 {
+    opacity: 1 !important;
+}
+
+/* ========== HOVER & INTERACTION ========== */
+.hover-area {
+    display: none;
+    cursor: pointer;
+}
+
+.hover-wrapper:hover .hover-area {
+    display: flex;
+}
+
+.gif-image {
+    max-height: 10rem;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+.wave1-container {  
+  height: 10vh;
+  background-color: #f10fb2;
+  position: relative;
+}
+
+.wave1-container::before {   
+  content: "";
+  width: 100%;
+  height: 81px;
+  position: absolute;
+  bottom: -0.3%;
+  left: 0;
+  background-size: auto;
+  background-repeat: repeat no-repeat;
+  background-position: 62vw bottom;
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1200  134' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M0 98L50 92C100 86 200 74 300 50C400 26 500 -10 600 2C700 14 800 74 900 98C1000 122 1100 110 1150 104L1200 98V134H1150C1100 134 1000 134 900 134C800 134 700 134 600 134C500 134 400 134 300 134C200 134 100 134 50 134H0V98Z' fill='%23ffecf2'/></svg>");
+}
+
+.wave2-container {  
+  height: 10vh;
+  background-color: #ffecf2;
+  position: relative;
+}
+
+.wave2-container::before {   
+  content: "";
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  bottom: -0.3%;
+  left: 0;
+  background-size: auto;
+  background-repeat: repeat no-repeat;
+  background-position: 72vw bottom;
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1200  129' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M0 95L50 89C100 83 200 72 300 48C400 25 500 -10 600 2C700 13 800 72 900 95C1000 118 1100 107 1150 101L1200 95V130H1150C1100 130 1000 130 900 130C800 130 700 130 600 130C500 130 400 130 300 130C200 130 100 130 50 130H0V95Z' fill='%23f10fb2'/></svg>");
+}
+
+
+@media(max-width:850px) {
+  .wave1-container::before {    
+    height: 25px
+  }  
+  .wave2-container::before {    
+    height: 25px
+  }  
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width:992px) {
+    html {
+        font-size: 85%;
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 75%;
+    }
+}
+
+@media (max-width: 576px) {
+    html {
+        font-size: 60%;
+    }
+}
+
+@media (max-width: 390px) {
+    html {
+        font-size: 40%;
+    }
+}
